@@ -109,13 +109,49 @@ Falar com a gente
 ## NexGrade (/nexgrade.html)
 
 / NexGrade
-Em testes em 6 escolas estaduais do Paraná
+Em testes em escolas estaduais do Paraná · agora também para escolas particulares
+Sistema de grade horária escolar · escolas públicas e particulares
 A plataforma que organiza a operação pedagógica do início ao fim.
 Grade horária otimizada, arquivo da grade compatível com o RCO, agenda do professor
 no celular, reserva de espaços e um assistente de IA, em um só sistema,
 pensado para a rotina da gestão escolar.
-Pedir demonstração
+Pedir demonstração pelo WhatsApp
 Como reduz as janelas
+Veja funcionando
+O NexGrade passo a passo
+Em cerca de seis minutos, a Nexy mostra o cadastro de professores e turmas, a disponibilidade
+e a hora-atividade, os conflitos e, no fim, como gerar, melhorar e promover a grade.
+Gravado na Escola Demonstração, com dados fictícios.
+Primeiro contato? Veja por partes
+Vídeos curtos, de até 35 segundos, na ordem em que a escola usa o sistema. Escolha a parte e siga junto.
+Entrar e conhecer a tela principal
+O login com o e-mail da escola, a Visão Geral e o menu.
+Cadastrar professor
+Nome, e-mail e as disciplinas que ele leciona.
+Cadastrar turma e atribuir professores
+Curso e série trazem a matriz; depois, um professor para cada disciplina.
+Trocar o professor da turma
+As aulas da grade vão junto para o novo professor.
+Disponibilidade, bloqueios e HA
+Horários livres, bloqueados e de hora-atividade de cada professor.
+Conferir os conflitos
+O que cada aviso quer dizer e como resolver antes de gerar.
+Modo Rascunho
+Testar mudanças sem mexer na grade da escola.
+Gerar e melhorar a grade
+Gerar do zero no começo do ano; Melhorar para ajustes.
+Simular e promover
+Comparar com a grade de hoje e aplicar, com cópia de segurança.
+Imprimir e Assistente de IA
+PDFs por turma e por professor, e onde tirar dúvidas.
+Parte 1 de 10: Entrar e conhecer a tela principal
+Próxima parte →
+App do professor
+A Minha Agenda: calendário da escola, grade de aulas, PDF, reservas e o celular. Cerca de 1 minuto.
+App da pedagogia
+Presença dos professores, licenças, comunicados e relatórios. Cerca de 1 minuto e meio.
+App do gestor de reservas
+Pedidos, confirmação, PDF da semana e bloqueios. Cerca de 1 minuto e meio.
 Menos janelas
 Menos janelas na agenda dos professores
 O motor monta a grade buscando o menor número de janelas possível, sem
@@ -130,16 +166,12 @@ Antes de valer
 a coordenação compara na simulação e decide
 Como funciona
 Da escola cadastrada ao arquivo para o RCO em quatro passos
-1
 Os dados de sempre
 Professores, turmas, disciplinas, carga horária e disponibilidade, os mesmos dados que a escola já usa. O catálogo da SEED-PR já vem carregado.
-2
 O motor testa milhares de combinações
 Um motor de otimização próprio busca a distribuição com o menor número de janelas possível, respeitando cada regra da escola.
-3
 Revisão antes de aplicar
 A grade nova e as mudanças do dia a dia (trocar professor, disponibilidade, trocar aulas) ficam num rascunho de um turno, de algumas turmas ou da escola toda. A coordenação revisa a simulação e só então faz as mudanças valerem na escola; se houver professor em duas turmas no mesmo horário, o sistema avisa e não deixa passar.
-4
 Arquivo pronto para o RCO
 O NexGrade gera a grade no formato que o RCO importa, e a secretaria faz a importação com o próprio acesso. Sem redigitar aula por aula.
 Funcionalidades
@@ -239,6 +271,24 @@ Virada do ano com desfazer
 Turmas e professores passam para o ano novo. Tudo fica guardado, e um botão desfaz a virada enquanto a grade nova não for aplicada.
 Cadastro de códigos do RCO
 A escola envia o arquivo do RCO e os códigos SERE do ano e as matrizes são conferidos antes de gerar, sem digitar código à mão.
+Escolas particulares e confessionais
+Também para a escola particular, com as regras da própria escola
+As regras são da escola
+Sem a tabela de hora-atividade da rede estadual. A escola define se tem horário de planejamento na grade e quantos por professor, sem o teto de aulas por turno da SEED-PR.
+Matriz e calendário próprios
+A coordenação monta a matriz de cada série, com as frentes e as disciplinas da escola. O calendário pode ser em bimestres, com os dias letivos e os feriados da escola.
+Professora regente e especialistas
+No Infantil e nos anos iniciais, a regente fica com a maior parte das aulas e os especialistas entram nos horários dela. Enquanto a turma está com o especialista, o horário aparece como Permanência e não conta como janela.
+Sem a burocracia da rede na tela
+Sem RCO, SERE, NRE nem catálogo da SEED-PR. O motor de geração, o Modo Rascunho, a agenda do professor, as reservas e os relatórios são os mesmos das escolas estaduais.
+Mantenedoras
+Uma mantenedora, várias unidades
+Cada unidade com a sua grade
+Cada unidade tem professores, turmas e salas próprios. O professor que dá aula em duas unidades tem os horários da outra bloqueados na disponibilidade, sem choque entre elas.
+Cobrança no CNPJ certo
+A mensalidade pode sair no CNPJ da escola ou no da mantenedora. Na escola estadual, também no CNPJ da APMF.
+Implantação feita com a escola
+A nossa equipe cadastra a escola com os dados que ela já tem e acompanha a primeira grade com a coordenação, unidade por unidade.
 Segurança e controle
 Seus dados, suas regras, sua decisão final
 Cada escola tem sua própria base
@@ -265,6 +315,10 @@ Funciona com turma de período integral?
 Sim. A turma integral tem uma grade única de manhã e tarde, com os horários iguais aos do RCO, e o professor não fica em duas turmas no mesmo horário.
 Os professores precisam instalar algum aplicativo?
 Não. A Minha Agenda funciona como aplicativo direto pelo navegador do celular ou do computador, sem passar pela loja de apps.
+O NexGrade funciona para escola particular?
+Sim. Na escola particular o NexGrade usa as regras da própria escola: matriz e calendário próprios, horário de planejamento só se a escola tiver, professora regente com especialistas no Infantil e nos anos iniciais, e nada de RCO, SERE ou SEED-PR na tela.
+A cobrança pode sair no CNPJ da mantenedora?
+Sim. No cadastro, a escola informa o CNPJ da mantenedora (ou da APMF, na escola estadual) e escolhe em qual CNPJ a mensalidade é cobrada.
 O NexGrade guarda dados de alunos?
 Não. O NexGrade trabalha só com dados de professores e da equipe da escola, como nome, contato, disponibilidade e horários. As turmas aparecem apenas como turma, sem lista de alunos.
 Os dados de uma escola ficam visíveis para outra?
@@ -273,8 +327,7 @@ Quanto tempo leva para começar?
 Com os dados que a escola já tem hoje, a grade, a agenda do professor, as reservas, o assistente de IA e o arquivo para o RCO ficam prontos em dias, com a coordenação revisando cada passo.
 Vamos organizar a grade de horários da sua escola?
 Traga os dados que já existem hoje. A gente prepara tudo com você revisando cada passo.
-Pedir demonstração
-×
+Pedir demonstração pelo WhatsApp
 
 ## Soluções Educacionais (Nex Reserva) (/programa-educacional.html)
 
