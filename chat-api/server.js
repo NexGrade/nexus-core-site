@@ -200,7 +200,8 @@ const server = http.createServer(async (req, res) => {
   const allowed = cors(req, res);
   const path = req.url.split("?")[0];
 
-  if (req.method === "GET" && (path === "/health" || path === "/")) {
+  // HEAD também: o UptimeRobot (plano grátis) testa com HEAD; o Node não manda corpo nesse caso.
+  if ((req.method === "GET" || req.method === "HEAD") && (path === "/health" || path === "/")) {
     return send(res, 200, { ok: true, model: GEMINI_MODEL, keyConfigured: Boolean(GEMINI_API_KEY) });
   }
   if (req.method === "OPTIONS") { res.writeHead(allowed ? 204 : 403); return res.end(); }
