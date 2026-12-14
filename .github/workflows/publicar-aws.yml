@@ -1,0 +1,61 @@
+# Publica o site da Nexus Core e o chat Nexy no servidor da AWS em São Paulo (Lightsail nexgrade-api-sp)
+# a cada push na main. Liga/desliga pela variável do repositório SITE_AWS_PUBLICAR ("sim" = ligado)
+# (Settings -> Secrets and variables -> Actions -> Variables).
+# Segredos (os mesmos do repositório nexgrade-app): API_AWS_HOST, API_AWS_SSH_KEY, API_AWS_KNOWN_HOSTS.
+# No servidor: /opt/nexus-site/publicar-site.sh e /opt/nexus-chat/publicar-chat.sh
+# (instalados por scripts/aws-api/instalar-site-e-chat.sh no repositório nexgrade-app).
+# Plano: docs/plano-site-e-chat-aws.md (repositório nexgrade-app).
+name: Publicar na AWS (site e chat)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: publicar-site-aws
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    name: Empacotar e publicar o site e o chat
+    if: vars.SITE_AWS_PUBLICAR == 'sim'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Conferir o chat
+        run: node --check chat-api/server.js
+
+      # Só o que é do site vai para o ar: o chat-api/ (código e base de conhecimento) nunca fica público.
+      - name: Empacotar
+        run: |
+          tar -czf site.tgz *.html favicon.ico favicon.svg robots.txt sitemap.xml css img js video
+          tar -tzf site.tgz | grep -q '^index.html$'
+          if tar -tzf site.tgz | grep -q '^chat-api'; then echo "::error::chat-api no pacote do site"; exit 1; fi
+          tar -C chat-api -czf chat.tgz server.js package.json knowledge.md manual-nexgrade.md
+
+      - name: Preparar o acesso SSH
+        env:
+          SSH_KEY: ${{ secrets.API_AWS_SSH_KEY }}
+          KNOWN_HOSTS: ${{ secrets.API_AWS_KNOWN_HOSTS }}
+        run: |
+          mkdir -p ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+
+      # O publicar-chat.sh reinicia o chat, confere o /health e volta a versão anterior se falhar.
+      - name: Publicar o chat
+        env:
+          HOST: ${{ secrets.API_AWS_HOST }}
+        run: |
+          scp -o BatchMode=yes chat.tgz "deploy@${HOST}:/tmp/nexus-chat-${GITHUB_SHA}.tgz"
+          ssh -o BatchMode=yes "deploy@${HOST}" "/opt/nexus-chat/publicar-chat.sh ${GITHUB_SHA}"
+
+      - name: Publicar o site
+        env:
+          HOST: ${{ secrets.API_AWS_HOST }}
+        run: |
+          scp -o BatchMode=yes site.tgz "deploy@${HOST}:/tmp/nexus-site-${GITHUB_SHA}.tgz"
+          ssh -o BatchMode=yes "deploy@${HOST}" "/opt/nexus-site/publicar-site.sh ${GITHUB_SHA}"
