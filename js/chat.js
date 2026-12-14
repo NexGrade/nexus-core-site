@@ -1,7 +1,7 @@
 // Nexus Core — widget do assistente de IA
 // Conversa com o serviço chat-api no Render. Não guarda nada no navegador.
 (() => {
-  const API_URL = "https://nexus-core-chat.onrender.com/chat";
+  const API_URL = "/nexy/chat"; // chat na AWS, mesmo domínio do site (Caddy repassa /nexy/* ao serviço nexus-chat)
   const SUGESTOES = [
     "O que o NexGrade faz?",
     "Como funciona o Yardflow?",

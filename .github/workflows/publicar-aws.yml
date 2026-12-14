@@ -31,8 +31,9 @@ jobs:
       - name: Empacotar
         run: |
           tar -czf site.tgz *.html favicon.ico favicon.svg robots.txt sitemap.xml css img js video
-          tar -tzf site.tgz | grep -q '^index.html$'
-          if tar -tzf site.tgz | grep -q '^chat-api'; then echo "::error::chat-api no pacote do site"; exit 1; fi
+          tar -tzf site.tgz > lista.txt
+          grep -q '^index.html$' lista.txt
+          if grep -q '^chat-api' lista.txt; then echo "::error::chat-api no pacote do site"; exit 1; fi
           tar -C chat-api -czf chat.tgz server.js package.json knowledge.md manual-nexgrade.md
 
       - name: Preparar o acesso SSH
