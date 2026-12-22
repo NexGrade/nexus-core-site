@@ -1,7 +1,7 @@
-// Botao fixo do WhatsApp da Nexus Core em todas as paginas: (41) 99818-0353.
+// Botao fixo do WhatsApp da Nexus Core em todas as paginas: (41) 99840-5354.
 // Abre a conversa com uma mensagem pronta (na pagina do NexGrade, pedindo demonstracao).
 (function () {
-  var NUMERO = "5541998180353";
+  var NUMERO = "5541998405354";
   var naNexGrade = /nexgrade/i.test(location.pathname);
   var mensagem = naNexGrade
     ? "Olá! Quero agendar uma demonstração do NexGrade."
