@@ -199,7 +199,7 @@ Visão por turno, turma e professor
 PDF por turma e por professor
 Exportação em PDF, Excel e CSV
 Arquivo da grade compatível com o RCO
-Códigos SERE e Código Externo conferidos
+Códigos das turmas e das disciplinas do RCO conferidos
 Controle de ponto
 Relatório de carga horária
 Reserva de espaços
@@ -270,7 +270,7 @@ O ano letivo novo sem começar do zero
 Virada do ano com desfazer
 Turmas e professores passam para o ano novo. Tudo fica guardado, e um botão desfaz a virada enquanto a grade nova não for aplicada.
 Cadastro de códigos do RCO
-A escola envia o arquivo do RCO e os códigos SERE do ano e as matrizes são conferidos antes de gerar, sem digitar código à mão.
+A escola envia o arquivo do RCO, e os códigos das turmas e as matrizes do ano são conferidos antes de gerar, sem digitar código à mão.
 Escolas particulares e confessionais
 Também para a escola particular, com as regras da própria escola
 As regras são da escola
@@ -280,7 +280,7 @@ A coordenação monta a matriz de cada série, com as frentes e as disciplinas d
 Professora regente e especialistas
 No Infantil e nos anos iniciais, a regente fica com a maior parte das aulas e os especialistas entram nos horários dela. Enquanto a turma está com o especialista, o horário aparece como Permanência e não conta como janela.
 Sem a burocracia da rede na tela
-Sem RCO, SERE, NRE nem catálogo da SEED-PR. O motor de geração, o Modo Rascunho, a agenda do professor, as reservas e os relatórios são os mesmos das escolas estaduais.
+Sem RCO, NRE nem catálogo da SEED-PR. O motor de geração, o Modo Rascunho, a agenda do professor, as reservas e os relatórios são os mesmos das escolas estaduais.
 Mantenedoras
 Uma mantenedora, várias unidades
 Cada unidade com a sua grade
@@ -316,7 +316,7 @@ Sim. A turma integral tem uma grade única de manhã e tarde, com os horários i
 Os professores precisam instalar algum aplicativo?
 Não. A Minha Agenda funciona como aplicativo direto pelo navegador do celular ou do computador, sem passar pela loja de apps.
 O NexGrade funciona para escola particular?
-Sim. Na escola particular o NexGrade usa as regras da própria escola: matriz e calendário próprios, horário de planejamento só se a escola tiver, professora regente com especialistas no Infantil e nos anos iniciais, e nada de RCO, SERE ou SEED-PR na tela.
+Sim. Na escola particular o NexGrade usa as regras da própria escola: matriz e calendário próprios, horário de planejamento só se a escola tiver, professora regente com especialistas no Infantil e nos anos iniciais, e nada de RCO ou SEED-PR na tela.
 A cobrança pode sair no CNPJ da mantenedora?
 Sim. No cadastro, a escola informa o CNPJ da mantenedora (ou da APMF, na escola estadual) e escolhe em qual CNPJ a mensalidade é cobrada.
 O NexGrade guarda dados de alunos?
