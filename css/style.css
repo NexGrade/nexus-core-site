@@ -818,7 +818,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 
 .footer-col a:hover { color: var(--azul-claro); }
 
-/* Aviso de independencia (RCO, SERE e SEED-PR sao do Governo do Parana) */
+/* Aviso de independencia (RCO e SEED-PR sao do Governo do Parana) */
 .footer-aviso {
   font-size: 0.75rem;
   line-height: 1.5;
