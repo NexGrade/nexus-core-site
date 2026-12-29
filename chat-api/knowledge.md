@@ -238,6 +238,12 @@ Reserva em um toque
 Escolhe o espaço, o dia e a aula, vendo na hora o que está livre.
 Minha Agenda no computador
 A mesma agenda do celular, com a semana inteira na tela e as reservas logo abaixo.
+Planejamento de aulas
+Por aula, pela semana ou por conteúdo. Dá para copiar para outra turma, e a equipe pedagógica acompanha.
+Datas de prova
+O professor marca provas, trabalhos e recuperações na própria agenda e vê se a turma já tem outra avaliação no dia.
+Calendário do professor
+Planejamentos e avaliações aparecem no mês. Um toque no dia abre, cria ou edita.
 Telas reais do sistema. Nomes de escolas e de professores foram removidos ou substituídos por exemplos.
 Gestão escolar
 Pensado para a rotina das escolas públicas
