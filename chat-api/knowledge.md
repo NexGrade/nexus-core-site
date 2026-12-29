@@ -25,20 +25,16 @@ Monitoramento de pátio industrial
 O que fazemos
 Três frentes, uma forma de trabalhar.
 Nossos sistemas rodam no dia a dia de
-verdade: numa escola estadual com mais de 1.500 alunos, em testes
-em escolas estaduais do Paraná e em piloto numa grande montadora
+verdade: numa escola pública com mais de 1.500 alunos, em testes em escolas públicas e em piloto numa grande montadora
 do setor automotivo.
 Produto · Em testes
 NexGrade
-Geração de horário escolar com hora-atividade alinhada à tabela
-da SEED-PR e grade exportada em arquivo compatível com o RCO,
-inclusive turmas com trio e período integral.
+Geração de horário escolar que se adapta às regras da rede e ao sistema que a escola usa, com hora-atividade configurável, inclusive turmas com trio e período integral.
 Conhecer o NexGrade →
 Soluções · Ativo
 Soluções Educacionais
 Nex Reserva: sistema real em produção, eliminando processos
-manuais no agendamento de espaços de uma escola estadual do
-Paraná com mais de 1.500 alunos.
+manuais no agendamento de espaços de uma escola pública com mais de 1.500 alunos.
 Conhecer as soluções →
 Projeto · Piloto
 Yardflow
@@ -74,7 +70,7 @@ Fundadora & Diretora de Tecnologia e Educação na Nexus Core
 "Software de verdade não nasce de hipóteses em salas de reunião, mas do entendimento profundo da rotina de quem está na ponta — na sala de aula, na secretaria ou na linha de produção."
 Perfil Executivo & Trajetória
 Da sala de aula ao chão de fábrica, até a engenharia de software
-Com uma sólida e multifacetada trajetória como educadora e especialista técnica na Rede Estadual de Ensino do Paraná (SEED/PR), Simone leciona e atua nas áreas de Administração, Planejamento e Controle da Produção (PCP) e Desenvolvimento de Sistemas. Sua atuação acadêmica e prática a credenciou como uma ponte estratégica entre a teoria da engenharia de processos e a execução real de engenharia de software.
+Com uma sólida e multifacetada trajetória como educadora e especialista técnica na rede pública estadual de ensino, Simone leciona e atua nas áreas de Administração, Planejamento e Controle da Produção (PCP) e Desenvolvimento de Sistemas. Sua atuação acadêmica e prática a credenciou como uma ponte estratégica entre a teoria da engenharia de processos e a execução real de engenharia de software.
 Profunda conhecedora das dores operacionais enfrentadas por instituições públicas, escolas e indústrias, Simone fundou a Nexus Core Tecnologia a partir de uma provocação clara: unificar duas frentes que historicamente caminham separadas — a formação de talentos com rigor técnico e o desenvolvimento de softwares de alta performance e disponibilidade em produção.
 Diferenciais de Liderança
 O que essa trajetória traz para cada projeto
@@ -91,7 +87,7 @@ Tecnologia de impacto real para quem transforma o dia a dia.
 Missão
 Desenvolver e entregar soluções de software eficientes, seguras e intuitivas que otimizem a gestão educacional e operacional no Brasil. Existimos para resolver problemas reais de quem ensina, aprende e produz — transformando rotinas complexas em processos ágeis por meio de tecnologia pronta para o uso diário e com impacto mensurável.
 Visão
-Ser a principal referência em softwares de alta confiabilidade e gestão operacional para o setor educacional e industrial, consolidando nossa presença a partir do Paraná e expandindo com sustentabilidade, mantendo em cada novo sistema a mesma excelência, proximidade e rigor técnico do nosso primeiro projeto piloto.
+Ser a principal referência em softwares de alta confiabilidade e gestão operacional para o setor educacional e industrial, consolidando nossa presença e expandindo com sustentabilidade, mantendo em cada novo sistema a mesma excelência, proximidade e rigor técnico do nosso primeiro projeto piloto.
 Valores
 O que guia cada decisão na Nexus Core
 Contexto Real Antes do Código
@@ -109,10 +105,10 @@ Falar com a gente
 ## NexGrade (/nexgrade.html)
 
 / NexGrade
-Em testes em escolas estaduais do Paraná · agora também para escolas particulares
+Em testes em escolas públicas · agora também para escolas particulares
 Sistema de grade horária escolar · escolas públicas e particulares
 A plataforma que organiza a operação pedagógica do início ao fim.
-Grade horária otimizada, arquivo da grade compatível com o RCO, agenda do professor
+Grade horária otimizada, adaptada às regras da rede e ao sistema que a escola usa, agenda do professor
 no celular, reserva de espaços e um assistente de IA, em um só sistema,
 pensado para a rotina da gestão escolar.
 Pedir demonstração pelo WhatsApp
@@ -156,7 +152,7 @@ Menos janelas
 Menos janelas na agenda dos professores
 O motor monta a grade buscando o menor número de janelas possível, sem
 mudar a carga horária de ninguém e com a hora-atividade distribuída
-conforme a tabela da SEED-PR. Com a grade pronta, o Melhorar reorganiza
+conforme a regra da rede ou da escola. Com a grade pronta, o Melhorar reorganiza
 só o necessário para tirar as janelas que sobraram.
 Mesma carga
 nenhum professor ganha ou perde aula para fechar janela
@@ -165,19 +161,19 @@ a hora-atividade ocupa os horários vagos entre as aulas
 Antes de valer
 a coordenação compara na simulação e decide
 Como funciona
-Da escola cadastrada ao arquivo para o RCO em quatro passos
+Da escola cadastrada à grade pronta em quatro passos
 Os dados de sempre
-Professores, turmas, disciplinas, carga horária e disponibilidade, os mesmos dados que a escola já usa. O catálogo da SEED-PR já vem carregado.
+Professores, turmas, disciplinas, carga horária e disponibilidade, os mesmos dados que a escola já usa. O catálogo de matrizes já vem carregado.
 O motor testa milhares de combinações
 Um motor de otimização próprio busca a distribuição com o menor número de janelas possível, respeitando cada regra da escola.
 Revisão antes de aplicar
 A grade nova e as mudanças do dia a dia (trocar professor, disponibilidade, trocar aulas) ficam num rascunho de um turno, de algumas turmas ou da escola toda. A coordenação revisa a simulação e só então faz as mudanças valerem na escola; se houver professor em duas turmas no mesmo horário, o sistema avisa e não deixa passar.
-Arquivo pronto para o RCO
-O NexGrade gera a grade no formato que o RCO importa, e a secretaria faz a importação com o próprio acesso. Sem redigitar aula por aula.
+Pronto para o sistema da sua escola
+A grade sai em PDF, em Excel e em arquivo para importação. O formato é conferido com a escola na implantação, e a secretaria faz a importação com o próprio acesso.
 Funcionalidades
 Tudo o que a escola usa, em um só sistema
 Da montagem da escola à agenda do professor: grade, hora-atividade, reservas, planejamento, provas e relatórios.
-Catálogo de cursos conforme a SEED-PR
+Catálogo de cursos com matrizes de referência
 Calendário letivo da rede
 Cadastro de professores e habilitações
 Disponibilidade por professor
@@ -198,8 +194,8 @@ Alerta de conflitos
 Visão por turno, turma e professor
 PDF por turma e por professor
 Exportação em PDF, Excel e CSV
-Arquivo da grade compatível com o RCO
-Códigos das turmas e das disciplinas do RCO conferidos
+Arquivo da grade adaptado ao sistema que a escola usa
+Códigos das turmas e das disciplinas conferidos
 Controle de ponto
 Relatório de carga horária
 Reserva de espaços
@@ -217,7 +213,7 @@ Clique em qualquer tela para ampliar.
 Para a coordenação
 Visão geral
 Professores, turmas, aulas distribuídas e conflitos em uma única tela, com o menu na ordem em que a escola trabalha.
-Catálogo SEED-PR
+Catálogo de cursos
 Cursos com matrizes e cargas horárias. A escola só marca os cursos que oferta.
 Calendário escolar
 Trimestres, feriados e recessos do ano letivo, com os dias letivos contados automaticamente.
@@ -250,15 +246,15 @@ Telas reais do sistema. Nomes de escolas e de professores foram removidos ou sub
 Gestão escolar
 Pensado para a rotina das escolas públicas
 Catálogo de cursos pronto para usar
-Mais de 400 matrizes da rede para 2027: Ensino Regular, integral, cívico-militar, campo, EJA e técnicos, com as disciplinas e as cargas de cada série. Toda escola já começa com o catálogo.
-Hora-atividade conforme a SEED-PR
-A proporção aula/hora-atividade segue a Resolução GS/SEED 6.133/2026, que vale para 2027, e fica configurável, porque a regra está em discussão judicial e pode mudar.
+Mais de 400 matrizes de referência para 2027: Ensino Regular, integral, cívico-militar, campo, EJA e técnicos, com as disciplinas e as cargas de cada série. A escola usa as que oferta, ajusta ou monta a própria.
+Hora-atividade conforme a sua rede
+A proporção entre aulas e hora-atividade é configurável, porque cada rede tem a sua regra e ela pode mudar.
 Calendário letivo da rede
-Trimestres, dias letivos, feriados e recessos da SEED-PR já cadastrados. A grade nasce alinhada ao calendário da rede.
+Bimestres ou trimestres, dias letivos, feriados e recessos no sistema. A grade nasce alinhada ao calendário da rede ou da escola.
 Reserva de espaços ligada à grade
 Laboratório, quadra e sala de recursos em um só lugar, com limite semanal e prioridade por professor definidos pela coordenação.
 Regras da rede
-As regras da SEED-PR já funcionam no sistema
+O sistema se adapta às regras da sua rede
 Aulas assíncronas
 Ocupam a agenda do professor sem tirar aula da turma. O gerador prefere o meio do turno e o app avisa quando é preciso registrar entrada ou saída.
 Docência por trio
@@ -266,35 +262,35 @@ Três disciplinas do itinerário, cada uma com seu professor, sempre juntas no m
 Co-docência
 Dois professores na mesma aula, titular e apoio, com a carga contando para os dois e a grade mostrando os dois nomes.
 Novo
-Da grade pronta para o arquivo do RCO
+Da grade pronta para o sistema da sua escola
 Todas as turmas de uma vez
-A grade vira o arquivo que a secretaria importa no RCO, um por turno, igual ao PDF por turma. Sem redigitar aula por aula.
+A grade vira um arquivo por turno, igual ao PDF por turma, para a secretaria importar com o próprio acesso.
 Turmas com trio também
-O arquivo do RCO aceita uma disciplina por horário. Para trio, dupla e disciplinas com o mesmo código, há uma etapa a mais, feita pela secretaria com o próprio acesso e com orientação do suporte do NexGrade. O sistema avisa quais turmas precisam.
+Alguns sistemas aceitam só uma disciplina por horário. Para trio e dupla, pode haver uma etapa a mais, feita pela secretaria com orientação do suporte do NexGrade. O sistema avisa quais turmas precisam.
 Turno Integral
-Turmas de manhã e tarde, como a Formação de Docentes, com os horários iguais aos do RCO e sem choque de professor entre os turnos.
+Turmas de manhã e tarde, como a Formação de Docentes, com os horários de cada turno e sem choque de professor entre os turnos.
 Começo do ano
 O ano letivo novo sem começar do zero
 Virada do ano com desfazer
 Turmas e professores passam para o ano novo. Tudo fica guardado, e um botão desfaz a virada enquanto a grade nova não for aplicada.
-Cadastro de códigos do RCO
-A escola envia o arquivo do RCO, e os códigos das turmas e as matrizes do ano são conferidos antes de gerar, sem digitar código à mão.
+Cadastro de códigos
+A escola envia o arquivo com os códigos das turmas e das disciplinas, e o sistema confere tudo antes de gerar, sem digitar código à mão.
 Escolas particulares e confessionais
 Também para a escola particular, com as regras da própria escola
 As regras são da escola
-Sem a tabela de hora-atividade da rede estadual. A escola define se tem horário de planejamento na grade e quantos por professor, sem o teto de aulas por turno da SEED-PR.
+Sem tabela de hora-atividade imposta. A escola define se tem horário de planejamento na grade e quantos por professor, sem teto de aulas por turno da rede pública.
 Matriz e calendário próprios
 A coordenação monta a matriz de cada série, com as frentes e as disciplinas da escola. O calendário pode ser em bimestres, com os dias letivos e os feriados da escola.
 Professora regente e especialistas
 No Infantil e nos anos iniciais, a regente fica com a maior parte das aulas e os especialistas entram nos horários dela. Enquanto a turma está com o especialista, o horário aparece como Permanência e não conta como janela.
 Sem a burocracia da rede na tela
-Sem RCO, NRE nem catálogo da SEED-PR. O motor de geração, o Modo Rascunho, a agenda do professor, as reservas e os relatórios são os mesmos das escolas estaduais.
+Só aparece o que a escola particular usa. O motor de geração, o Modo Rascunho, a agenda do professor, as reservas e os relatórios são os mesmos das escolas públicas.
 Mantenedoras
 Uma mantenedora, várias unidades
 Cada unidade com a sua grade
 Cada unidade tem professores, turmas e salas próprios. O professor que dá aula em duas unidades tem os horários da outra bloqueados na disponibilidade, sem choque entre elas.
 Cobrança no CNPJ certo
-A mensalidade pode sair no CNPJ da escola ou no da mantenedora. Na escola estadual, também no CNPJ da APMF.
+A mensalidade pode sair no CNPJ da escola ou no da mantenedora. Na escola pública, também no CNPJ da associação de pais e mestres.
 Implantação feita com a escola
 A nossa equipe cadastra a escola com os dados que ela já tem e acompanha a primeira grade com a coordenação, unidade por unidade.
 Segurança e controle
@@ -309,30 +305,30 @@ Relatórios para conferir e validar
 Grade, controle de ponto e carga horária em PDF, Excel ou CSV.
 Perguntas frequentes
 Dúvidas comuns das coordenações
-O NexGrade já vem com as matrizes da SEED-PR?
-Sim. O catálogo conforme a SEED-PR vem pronto, com mais de 400 matrizes para 2027 (Ensino Regular, integral, cívico-militar, campo, EJA e técnicos), as disciplinas e as cargas de cada série. A escola só marca os cursos que oferta.
+O NexGrade já vem com matrizes curriculares?
+Sim. O catálogo traz mais de 400 matrizes de referência para 2027 (Ensino Regular, integral, cívico-militar, campo, EJA e técnicos), com as disciplinas e as cargas de cada série. A escola marca as que oferta, ajusta o que for diferente na sua rede ou monta a própria matriz.
 Como a hora-atividade é calculada?
-Alinhada à tabela de hora-atividade da SEED-PR, seguindo a Resolução GS/SEED 6.133/2026, que vale para 2027. A proporção fica configurável no sistema, e não fixa no código, porque essa regra está em discussão judicial e pode mudar.
+Pela regra da rede ou da própria escola. A proporção entre aulas e hora-atividade é configurável no sistema, e não fixa no código, porque cada rede tem a sua regra e ela pode mudar.
 A grade nova substitui a atual automaticamente?
 Não. Toda grade gerada nasce no Modo Rascunho. A coordenação revisa, compara e decide se ela passa a valer na escola. Se algo não ficar bom, é possível voltar para a grade anterior.
 O que é uma janela na agenda do professor?
 É o tempo vago entre duas aulas do mesmo professor no mesmo turno. O motor de otimização busca a distribuição com o menor número de janelas possível, respeitando todas as regras da escola.
-O NexGrade é compatível com o RCO?
-Sim. O NexGrade gera a grade em arquivo no formato que o RCO importa, e a importação é feita pela secretaria da escola, com o próprio acesso. Turmas com trio ou dupla têm uma etapa a mais, feita pela secretaria com o próprio acesso e com orientação do suporte do NexGrade.
+O NexGrade funciona com o sistema que a escola já usa?
+O NexGrade se adapta ao sistema da sua escola. A grade sai em PDF, em Excel e em arquivo para importação, e o formato é conferido com a escola na implantação. A importação é feita pela secretaria, com o próprio acesso. O NexGrade não grava nada em outros sistemas.
 Funciona com turma de período integral?
-Sim. A turma integral tem uma grade única de manhã e tarde, com os horários iguais aos do RCO, e o professor não fica em duas turmas no mesmo horário.
+Sim. A turma integral tem uma grade única de manhã e tarde, com os horários de cada turno, e o professor não fica em duas turmas no mesmo horário.
 Os professores precisam instalar algum aplicativo?
 Não. A Minha Agenda funciona como aplicativo direto pelo navegador do celular ou do computador, sem passar pela loja de apps.
 O NexGrade funciona para escola particular?
-Sim. Na escola particular o NexGrade usa as regras da própria escola: matriz e calendário próprios, horário de planejamento só se a escola tiver, professora regente com especialistas no Infantil e nos anos iniciais, e nada de RCO ou SEED-PR na tela.
+Sim. Na escola particular o NexGrade usa as regras da própria escola: matriz e calendário próprios, horário de planejamento só se a escola tiver, professora regente com especialistas no Infantil e nos anos iniciais, e só o que a escola particular usa na tela.
 A cobrança pode sair no CNPJ da mantenedora?
-Sim. No cadastro, a escola informa o CNPJ da mantenedora (ou da APMF, na escola estadual) e escolhe em qual CNPJ a mensalidade é cobrada.
+Sim. No cadastro, a escola informa o CNPJ da mantenedora (ou da associação de pais e mestres, na escola pública) e escolhe em qual CNPJ a mensalidade é cobrada.
 O NexGrade guarda dados de alunos?
 Não. O NexGrade trabalha só com dados de professores e da equipe da escola, como nome, contato, disponibilidade e horários. As turmas aparecem apenas como turma, sem lista de alunos.
 Os dados de uma escola ficam visíveis para outra?
 Não. Cada escola tem sua própria base. Professores, turmas e disponibilidade nunca se misturam com os de outra instituição.
 Quanto tempo leva para começar?
-Com os dados que a escola já tem hoje, a grade, a agenda do professor, as reservas, o assistente de IA e o arquivo para o RCO ficam prontos em dias, com a coordenação revisando cada passo.
+Com os dados que a escola já tem hoje, a grade, a agenda do professor, as reservas, o assistente de IA e o arquivo da grade ficam prontos em dias, com a coordenação revisando cada passo.
 Vamos organizar a grade de horários da sua escola?
 Traga os dados que já existem hoje. A gente prepara tudo com você revisando cada passo.
 Pedir demonstração pelo WhatsApp
@@ -439,6 +435,10 @@ NexGrade (horário escolar), Soluções Educacionais (Nex Reserva) ou Yardflow (
 E-mail: contato@nexuscoretecnologia.com.br
 Formulário: /contato.html
 Localização: Piraquara, Paraná — Brasil
+
+## Termos de Uso (/termos.html)
+
+Regras de uso do NexGrade, sempre disponíveis no site e no sistema: quem pode usar, acesso sem senha, uso permitido, dados pessoais, cópias de segurança, suporte (e-mail e WhatsApp, em dias úteis, das 8h às 18h), responsabilidades e encerramento. As condições comerciais ficam no contrato assinado com cada escola, que não é publicado.
 
 ## Privacidade (/privacidade.html)
 
