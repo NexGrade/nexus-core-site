@@ -1,4 +1,7 @@
 document.addEventListener("DOMContentLoaded", () => {
+  // ano do rodape sempre atual
+  document.querySelectorAll(".ano").forEach((e) => { e.textContent = Math.max(2026, new Date().getFullYear()); });
+
   const toggle = document.querySelector(".nav-toggle");
   const nav = document.querySelector(".main-nav");
   if (!toggle || !nav) return;
