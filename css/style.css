@@ -318,7 +318,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .btn-primary { background: var(--azul); color: white; }
 .btn-primary:hover { background: var(--azul-claro); transform: translateY(-1px); }
 
-.btn-ghost { border-color: var(--border); color: var(--texto); }
+.btn-ghost { background: transparent; border-color: var(--border); color: var(--texto); }
 .btn-ghost:hover { border-color: var(--azul-claro); color: var(--azul-claro); }
 
 /* Status strip — o "quadro de status" que é a assinatura visual do site:
@@ -782,7 +782,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  grid-template-columns: 1.3fr 0.9fr 0.95fr 1.45fr 0.6fr;
   gap: 30px;
   margin-bottom: 40px;
 }
@@ -861,3 +861,16 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   .whatsapp-flutuante { padding: 14px; left: 14px; bottom: 14px; }
   .whatsapp-flutuante span { display: none; }
 }
+
+/* [REVISAO-2912] tabela de fornecedores: no celular, cada fornecedor vira um bloco (antes a tabela ficava cortada) */
+@media (max-width: 720px) {
+  .tabela-fornecedores thead { display: none; }
+  .tabela-fornecedores, .tabela-fornecedores tbody, .tabela-fornecedores tr, .tabela-fornecedores td { display: block; width: 100%; }
+  .tabela-fornecedores tr { padding: 14px 0; border-bottom: 1px solid var(--border); }
+  .tabela-fornecedores tr:last-child { border-bottom: none; }
+  .tabela-fornecedores td { border-bottom: none !important; padding: 4px 0 !important; }
+  .tabela-fornecedores td:not(:first-child)::before { content: attr(data-rotulo); display: block; font-size: 0.75rem; color: var(--texto-muted); margin-top: 6px; }
+  .footer-col:nth-child(4) { grid-column: 1 / -1; order: 1; } /* e-mail inteiro na mesma linha */
+}
+.videos-mais { margin-top: 26px; color: var(--texto-muted); }
+.videos-mais a { color: var(--azul-claro); font-weight: 600; }

@@ -18,13 +18,13 @@ NexGrade
 Gestão de horário escolar
 Ativo
 Nex Reserva
-Programa educacional
+Reserva de espaços escolares
 Piloto
 Yardflow
 Monitoramento de pátio industrial
 O que fazemos
 Três frentes, uma forma de trabalhar.
-Não vendemos slideware. Nossos sistemas rodam no dia a dia de
+Nossos sistemas rodam no dia a dia de
 verdade: numa escola estadual com mais de 1.500 alunos, em testes
 em escolas estaduais do Paraná e em piloto numa grande montadora
 do setor automotivo.
@@ -77,7 +77,7 @@ Da sala de aula ao chão de fábrica, até a engenharia de software
 Com uma sólida e multifacetada trajetória como educadora e especialista técnica na Rede Estadual de Ensino do Paraná (SEED/PR), Simone leciona e atua nas áreas de Administração, Planejamento e Controle da Produção (PCP) e Desenvolvimento de Sistemas. Sua atuação acadêmica e prática a credenciou como uma ponte estratégica entre a teoria da engenharia de processos e a execução real de engenharia de software.
 Profunda conhecedora das dores operacionais enfrentadas por instituições públicas, escolas e indústrias, Simone fundou a Nexus Core Tecnologia a partir de uma provocação clara: unificar duas frentes que historicamente caminham separadas — a formação de talentos com rigor técnico e o desenvolvimento de softwares de alta performance e disponibilidade em produção.
 Diferenciais de Liderança
-O que essa trajetória traz pra dentro de cada projeto
+O que essa trajetória traz para cada projeto
 Visão Sistêmica de Processos (PCP aplicado à TI)
 Aplica métodos rigorosos de Planejamento e Controle da Produção na arquitetura de sistemas, garantindo que o software não apenas rode, mas otimize tempos, reduza gargalos e traga previsibilidade para os gestores.
 Domínio do Ecossistema Educacional Público
@@ -176,7 +176,7 @@ Arquivo pronto para o RCO
 O NexGrade gera a grade no formato que o RCO importa, e a secretaria faz a importação com o próprio acesso. Sem redigitar aula por aula.
 Funcionalidades
 Tudo o que a escola usa, em um só sistema
-Da montagem da escola à agenda do professor: grade, hora-atividade, reservas e relatórios.
+Da montagem da escola à agenda do professor: grade, hora-atividade, reservas, planejamento, provas e relatórios.
 Catálogo de cursos conforme a SEED-PR
 Calendário letivo da rede
 Cadastro de professores e habilitações
@@ -205,6 +205,8 @@ Relatório de carga horária
 Reserva de espaços
 Regras de reserva por professor
 Minha Agenda no celular e no computador
+Planejamento de aulas do professor
+Provas e avaliações na agenda
 Assistente de IA no sistema
 Volta para a grade anterior
 Aula manual com professores aptos
@@ -237,7 +239,7 @@ Um dia por vez, com abas por turno, hora-atividade sinalizada e PDF da agenda.
 Reserva em um toque
 Escolhe o espaço, o dia e a aula, vendo na hora o que está livre.
 Minha Agenda no computador
-A mesma agenda do celular, com a semana inteira na tela e as reservas logo abaixo.
+A mesma agenda do celular, com a semana inteira na tela e a prova marcada na própria aula.
 Planejamento de aulas
 Por aula, pela semana ou por conteúdo. Dá para copiar para outra turma, e a equipe pedagógica acompanha.
 Datas de prova
@@ -248,15 +250,15 @@ Telas reais do sistema. Nomes de escolas e de professores foram removidos ou sub
 Gestão escolar
 Pensado para a rotina das escolas públicas
 Catálogo de cursos pronto para usar
-78 cursos conforme a SEED-PR, com Ensino Regular e 63 técnicos, as matrizes de cada série, as disciplinas e as cargas. Toda escola já começa com o catálogo.
+Mais de 400 matrizes da rede para 2027: Ensino Regular, integral, cívico-militar, campo, EJA e técnicos, com as disciplinas e as cargas de cada série. Toda escola já começa com o catálogo.
 Hora-atividade conforme a SEED-PR
-A proporção aula/hora-atividade segue a Resolução 7.200/2025 e fica configurável, porque a regra está em discussão judicial e pode mudar.
+A proporção aula/hora-atividade segue a Resolução GS/SEED 6.133/2026, que vale para 2027, e fica configurável, porque a regra está em discussão judicial e pode mudar.
 Calendário letivo da rede
 Trimestres, dias letivos, feriados e recessos da SEED-PR já cadastrados. A grade nasce alinhada ao calendário da rede.
 Reserva de espaços ligada à grade
 Laboratório, quadra e sala de recursos em um só lugar, com limite semanal e prioridade por professor definidos pela coordenação.
-Regras de 2026
-As novas regras da SEED-PR já funcionam no sistema
+Regras da rede
+As regras da SEED-PR já funcionam no sistema
 Aulas assíncronas
 Ocupam a agenda do professor sem tirar aula da turma. O gerador prefere o meio do turno e o app avisa quando é preciso registrar entrada ou saída.
 Docência por trio
@@ -300,7 +302,7 @@ Seus dados, suas regras, sua decisão final
 Cada escola tem sua própria base
 Professores, turmas e disponibilidade de uma escola nunca se misturam com os de outra.
 Nada é aplicado sem revisão
-Toda grade gerada fica em modo de teste até a coordenação aprovar.
+Toda grade gerada fica no rascunho até a coordenação aprovar.
 Sempre reversível
 Se algo não ficar bom, é possível voltar para a grade anterior a qualquer momento.
 Relatórios para conferir e validar
@@ -308,11 +310,11 @@ Grade, controle de ponto e carga horária em PDF, Excel ou CSV.
 Perguntas frequentes
 Dúvidas comuns das coordenações
 O NexGrade já vem com as matrizes da SEED-PR?
-Sim. O catálogo de cursos conforme a SEED-PR vem pronto, com 78 cursos (Ensino Regular e 63 técnicos), as matrizes de cada série, as disciplinas e as cargas. A escola só marca os cursos que oferta.
+Sim. O catálogo conforme a SEED-PR vem pronto, com mais de 400 matrizes para 2027 (Ensino Regular, integral, cívico-militar, campo, EJA e técnicos), as disciplinas e as cargas de cada série. A escola só marca os cursos que oferta.
 Como a hora-atividade é calculada?
-Alinhada à tabela de hora-atividade da SEED-PR, seguindo a Resolução 7.200/2025. A proporção fica configurável no sistema, e não fixa no código, porque essa regra está em discussão judicial e pode mudar.
+Alinhada à tabela de hora-atividade da SEED-PR, seguindo a Resolução GS/SEED 6.133/2026, que vale para 2027. A proporção fica configurável no sistema, e não fixa no código, porque essa regra está em discussão judicial e pode mudar.
 A grade nova substitui a atual automaticamente?
-Não. Toda grade gerada nasce em modo de teste. A coordenação revisa, compara e decide se ela passa a valer na escola. Se algo não ficar bom, é possível voltar para a grade anterior.
+Não. Toda grade gerada nasce no Modo Rascunho. A coordenação revisa, compara e decide se ela passa a valer na escola. Se algo não ficar bom, é possível voltar para a grade anterior.
 O que é uma janela na agenda do professor?
 É o tempo vago entre duas aulas do mesmo professor no mesmo turno. O motor de otimização busca a distribuição com o menor número de janelas possível, respeitando todas as regras da escola.
 O NexGrade é compatível com o RCO?
@@ -340,8 +342,7 @@ Pedir demonstração pelo WhatsApp
 / Soluções Educacionais
 Em produção
 Tecnologia que estrutura, gestão que transforma.
-Sistemas de alta disponibilidade projetados para substituir rotinas
-manuais por processos inteligentes, otimizar o tempo das equipes e
+Sistemas projetados para substituir rotinas manuais por processos inteligentes, otimizar o tempo das equipes e
 conectar toda a comunidade escolar com segurança e usabilidade.
 Software em Produção
 Sistema de verdade, rodando numa escola de verdade
@@ -360,12 +361,12 @@ Bloqueio e liberação de horários por ausência de docente (no-show), evitando
 Histórico e Auditabilidade:
 Relatórios detalhados de uso dos espaços para prestação de contas e planejamento pedagógico.
 Arquitetura Robusta:
-Desenvolvido em Node.js, TypeScript e PostgreSQL para garantir alta velocidade e disponibilidade.
+Desenvolvido em Node.js, TypeScript e PostgreSQL, tecnologias maduras, rápidas e fáceis de manter.
 Node.js + TypeScript
 Drizzle ORM
 PostgreSQL
 Diferenciais da Engenharia Nexus Core na Educação
-Engenharia pensada pro dia a dia da escola, não só pra demonstração
+Engenharia pensada para o dia a dia da escola, não só para demonstração
 Testado no Chão da Escola
 Softwares que já nascem em produção, suportando acessos simultâneos diários e rotinas intensas de uso real.
 Foco na Experiência do Usuário (UX)
@@ -412,13 +413,13 @@ Mesmo padrão de engenharia usado nos outros sistemas da Nexus Core.
 TypeScript
 Node.js + Express
 Drizzle ORM
-PostgreSQL (Supabase)
+PostgreSQL
 React + Vite
 PWA + Service Worker
 Web Push (VAPID)
 Geofence via fórmula de Haversine
 Sua operação perde tempo localizando caminhão no pátio?
-Contamos como o piloto funciona hoje e como adaptar pra sua planta.
+Contamos como o piloto funciona hoje e como adaptar para a sua planta.
 Falar sobre um piloto
 
 ## Contato (/contato.html)

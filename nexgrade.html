@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>NexGrade — Sistema de grade horária para escolas públicas e particulares | Nexus Core</title>
-<meta name="description" content="Sistema de grade horária escolar para escolas públicas e particulares: grade com menos janelas, hora-atividade alinhada à tabela da SEED-PR ou regras da própria escola, arquivo compatível com o RCO, agenda do professor no celular e reservas.">
+<meta name="description" content="Grade horária escolar com menos janelas, hora-atividade pela tabela da SEED-PR, arquivo compatível com o RCO e agenda do professor. Para escolas públicas e particulares.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
@@ -14,16 +14,16 @@
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Nexus Core Tecnologia">
 <meta property="og:title" content="NexGrade — Sistema de grade horária para escolas públicas e particulares | Nexus Core">
-<meta property="og:description" content="Sistema de grade horária escolar para escolas públicas e particulares: grade com menos janelas, hora-atividade alinhada à tabela da SEED-PR ou regras da própria escola, arquivo compatível com o RCO, agenda do professor no celular e reservas.">
+<meta property="og:description" content="Grade horária escolar com menos janelas, hora-atividade pela tabela da SEED-PR, arquivo compatível com o RCO e agenda do professor. Para escolas públicas e particulares.">
 <meta property="og:url" content="https://nexuscoretecnologia.com.br/nexgrade.html">
 <meta property="og:image" content="https://nexuscoretecnologia.com.br/img/nexgrade/nexgrade-logo.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="NexGrade — Sistema de grade horária para escolas públicas e particulares | Nexus Core">
-<meta name="twitter:description" content="Sistema de grade horária escolar para escolas públicas e particulares: grade com menos janelas, hora-atividade alinhada à tabela da SEED-PR ou regras da própria escola, arquivo compatível com o RCO, agenda do professor no celular e reservas.">
+<meta name="twitter:description" content="Grade horária escolar com menos janelas, hora-atividade pela tabela da SEED-PR, arquivo compatível com o RCO e agenda do professor. Para escolas públicas e particulares.">
 <meta name="twitter:image" content="https://nexuscoretecnologia.com.br/img/nexgrade/nexgrade-logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=7">
+<link rel="stylesheet" href="css/style.css?v=8">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -62,10 +62,11 @@
    "image": "https://nexuscoretecnologia.com.br/img/nexgrade/hero-sistema.webp",
    "description": "Sistema de grade horária escolar para escolas públicas e particulares: grade com menos janelas, hora-atividade alinhada à tabela da SEED-PR ou regras da própria escola, arquivo compatível com o RCO, agenda do professor no celular e reservas.",
    "featureList": [
-    "Geração automática da grade horária sem janelas",
+    "Geração automática da grade horária com menos janelas",
     "Hora-atividade alinhada à tabela da SEED-PR",
     "Arquivo da grade compatível com o RCO",
     "Minha Agenda do professor no celular",
+    "Planejamento de aulas e datas de prova",
     "Presença dos professores",
     "Reserva de salas e equipamentos",
     "Relatórios em PDF e Excel",
@@ -92,7 +93,7 @@
      "name": "O NexGrade já vem com as matrizes da SEED-PR?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Sim. O catálogo de cursos conforme a SEED-PR vem pronto, com 78 cursos (Ensino Regular e 63 técnicos), as matrizes de cada série, as disciplinas e as cargas. A escola só marca os cursos que oferta."
+      "text": "Sim. O catálogo conforme a SEED-PR vem pronto, com mais de 400 matrizes para 2027 (Ensino Regular, integral, cívico-militar, campo, EJA e técnicos), as disciplinas e as cargas de cada série. A escola só marca os cursos que oferta."
      }
     },
     {
@@ -100,7 +101,7 @@
      "name": "Como a hora-atividade é calculada?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Alinhada à tabela de hora-atividade da SEED-PR, seguindo a Resolução 7.200/2025. A proporção fica configurável no sistema, e não fixa no código, porque essa regra está em discussão judicial e pode mudar."
+      "text": "Alinhada à tabela de hora-atividade da SEED-PR, seguindo a Resolução GS/SEED 6.133/2026, que vale para 2027. A proporção fica configurável no sistema, e não fixa no código, porque essa regra está em discussão judicial e pode mudar."
      }
     },
     {
@@ -108,7 +109,7 @@
      "name": "A grade nova substitui a atual automaticamente?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Não. Toda grade gerada nasce em modo de teste. A coordenação revisa, compara e decide se ela passa a valer na escola. Se algo não ficar bom, é possível voltar para a grade anterior."
+      "text": "Não. Toda grade gerada nasce no Modo Rascunho. A coordenação revisa, compara e decide se ela passa a valer na escola. Se algo não ficar bom, é possível voltar para a grade anterior."
      }
     },
     {
@@ -428,6 +429,7 @@
           </video>
         </div>
       </div>
+      <p class="videos-mais">Tem mais no canal: como editar uma turma, o Modo Rascunho e outros. <a href="https://www.youtube.com/@nexgradeescolas" target="_blank" rel="noopener noreferrer">Ver todos os vídeos no YouTube →</a></p>
     </div>
   </section>
 
@@ -489,7 +491,7 @@
       <div class="section-head">
         <span class="eyebrow">Funcionalidades</span>
         <h2>Tudo o que a escola usa, em um só sistema</h2>
-        <p>Da montagem da escola à agenda do professor: grade, hora-atividade, reservas e relatórios.</p>
+        <p>Da montagem da escola à agenda do professor: grade, hora-atividade, reservas, planejamento, provas e relatórios.</p>
       </div>
       <ul class="check-list">
           <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Catálogo de cursos conforme a SEED-PR</li>
@@ -520,6 +522,8 @@
           <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Reserva de espaços</li>
           <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Regras de reserva por professor</li>
           <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Minha Agenda no celular e no computador</li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Planejamento de aulas do professor</li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Provas e avaliações na agenda</li>
           <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Assistente de IA no sistema</li>
           <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Volta para a grade anterior</li>
           <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Aula manual com professores aptos</li>
@@ -604,8 +608,8 @@
       </a>
       <div class="shots shots-phone">
         <figure class="shot">
-          <button type="button" data-full="img/nexgrade/agenda-celular.webp" data-caption="Minha Agenda no celular" aria-label="Ampliar tela: Minha Agenda no celular">
-            <img src="img/nexgrade/agenda-celular.webp" alt="Minha Agenda do professor no celular, modo dia" loading="lazy">
+          <button type="button" data-full="img/nexgrade/agenda-celular.webp?v=2" data-caption="Minha Agenda no celular" aria-label="Ampliar tela: Minha Agenda no celular">
+            <img style="object-position: center 50%;" src="img/nexgrade/agenda-celular.webp?v=2" alt="Minha Agenda do professor no celular, modo dia" loading="lazy">
           </button>
           <figcaption><strong>Minha Agenda no celular</strong><span>Um dia por vez, com abas por turno, hora-atividade sinalizada e PDF da agenda.</span></figcaption>
         </figure>
@@ -616,10 +620,10 @@
           <figcaption><strong>Reserva em um toque</strong><span>Escolhe o espaço, o dia e a aula, vendo na hora o que está livre.</span></figcaption>
         </figure>
         <figure class="shot">
-          <button type="button" data-full="img/nexgrade/agenda-computador.webp" data-caption="Minha Agenda no computador" aria-label="Ampliar tela: Minha Agenda no computador">
-            <img style="object-fit: contain; object-position: top center;" src="img/nexgrade/agenda-computador.webp" alt="Minha Agenda do professor no computador, visão semanal" loading="lazy">
+          <button type="button" data-full="img/nexgrade/agenda-computador.webp?v=2" data-caption="Minha Agenda no computador" aria-label="Ampliar tela: Minha Agenda no computador">
+            <img style="object-fit: contain; object-position: top center;" src="img/nexgrade/agenda-computador.webp?v=2" alt="Minha Agenda do professor no computador, visão semanal" loading="lazy">
           </button>
-          <figcaption><strong>Minha Agenda no computador</strong><span>A mesma agenda do celular, com a semana inteira na tela e as reservas logo abaixo.</span></figcaption>
+          <figcaption><strong>Minha Agenda no computador</strong><span>A mesma agenda do celular, com a semana inteira na tela e a prova marcada na própria aula.</span></figcaption>
         </figure>
         <figure class="shot">
           <button type="button" data-full="img/nexgrade/planejamento-celular.webp" data-caption="Planejamento de aulas" aria-label="Ampliar tela: Planejamento de aulas">
@@ -654,11 +658,11 @@
         <div class="feature-grid">
           <div class="feature-item">
             <h4>Catálogo de cursos pronto para usar</h4>
-            <p>78 cursos conforme a SEED-PR, com Ensino Regular e 63 técnicos, as matrizes de cada série, as disciplinas e as cargas. Toda escola já começa com o catálogo.</p>
+            <p>Mais de 400 matrizes da rede para 2027: Ensino Regular, integral, cívico-militar, campo, EJA e técnicos, com as disciplinas e as cargas de cada série. Toda escola já começa com o catálogo.</p>
           </div>
           <div class="feature-item">
             <h4>Hora-atividade conforme a SEED-PR</h4>
-            <p>A proporção aula/hora-atividade segue a Resolução 7.200/2025 e fica configurável, porque a regra está em discussão judicial e pode mudar.</p>
+            <p>A proporção aula/hora-atividade segue a Resolução GS/SEED 6.133/2026, que vale para 2027, e fica configurável, porque a regra está em discussão judicial e pode mudar.</p>
           </div>
           <div class="feature-item">
             <h4>Calendário letivo da rede</h4>
@@ -671,8 +675,8 @@
         </div>
       </div>
       <div class="section-block">
-        <span class="eyebrow">Regras de 2026</span>
-        <h3 class="section-block-title">As novas regras da SEED-PR já funcionam no sistema</h3>
+        <span class="eyebrow">Regras da rede</span>
+        <h3 class="section-block-title">As regras da SEED-PR já funcionam no sistema</h3>
         <div class="feature-grid feature-grid-3">
           <div class="feature-item">
             <h4>Aulas assíncronas</h4>
@@ -784,7 +788,7 @@
         </div>
         <div class="feature-item">
           <h4>Nada é aplicado sem revisão</h4>
-          <p>Toda grade gerada fica em modo de teste até a coordenação aprovar.</p>
+          <p>Toda grade gerada fica no rascunho até a coordenação aprovar.</p>
         </div>
         <div class="feature-item">
           <h4>Sempre reversível</h4>
@@ -805,9 +809,9 @@
         <h2>Dúvidas comuns das coordenações</h2>
       </div>
       <div class="faq">
-        <details><summary>O NexGrade já vem com as matrizes da SEED-PR?</summary><p>Sim. O catálogo de cursos conforme a SEED-PR vem pronto, com 78 cursos (Ensino Regular e 63 técnicos), as matrizes de cada série, as disciplinas e as cargas. A escola só marca os cursos que oferta.</p></details>
-        <details><summary>Como a hora-atividade é calculada?</summary><p>Alinhada à tabela de hora-atividade da SEED-PR, seguindo a Resolução 7.200/2025. A proporção fica configurável no sistema, e não fixa no código, porque essa regra está em discussão judicial e pode mudar.</p></details>
-        <details><summary>A grade nova substitui a atual automaticamente?</summary><p>Não. Toda grade gerada nasce em modo de teste. A coordenação revisa, compara e decide se ela passa a valer na escola. Se algo não ficar bom, é possível voltar para a grade anterior.</p></details>
+        <details><summary>O NexGrade já vem com as matrizes da SEED-PR?</summary><p>Sim. O catálogo conforme a SEED-PR vem pronto, com mais de 400 matrizes para 2027 (Ensino Regular, integral, cívico-militar, campo, EJA e técnicos), as disciplinas e as cargas de cada série. A escola só marca os cursos que oferta.</p></details>
+        <details><summary>Como a hora-atividade é calculada?</summary><p>Alinhada à tabela de hora-atividade da SEED-PR, seguindo a Resolução GS/SEED 6.133/2026, que vale para 2027. A proporção fica configurável no sistema, e não fixa no código, porque essa regra está em discussão judicial e pode mudar.</p></details>
+        <details><summary>A grade nova substitui a atual automaticamente?</summary><p>Não. Toda grade gerada nasce no Modo Rascunho. A coordenação revisa, compara e decide se ela passa a valer na escola. Se algo não ficar bom, é possível voltar para a grade anterior.</p></details>
         <details><summary>O que é uma janela na agenda do professor?</summary><p>É o tempo vago entre duas aulas do mesmo professor no mesmo turno. O motor de otimização busca a distribuição com o menor número de janelas possível, respeitando todas as regras da escola.</p></details>
         <details><summary>O NexGrade é compatível com o RCO?</summary><p>Sim. O NexGrade gera a grade em arquivo no formato que o RCO importa, e a importação é feita pela secretaria da escola, com o próprio acesso. Turmas com trio ou dupla têm uma etapa a mais, feita pela secretaria com o próprio acesso e com orientação do suporte do NexGrade.</p></details>
         <details><summary>Funciona com turma de período integral?</summary><p>Sim. A turma integral tem uma grade única de manhã e tarde, com os horários iguais aos do RCO, e o professor não fica em duas turmas no mesmo horário.</p></details>
@@ -866,20 +870,26 @@
       <div class="footer-col">
         <h5>Contato</h5>
         <a href="mailto:contato@nexuscoretecnologia.com.br">contato@nexuscoretecnologia.com.br</a>
-        <a href="mailto:privacidade@nexuscoretecnologia.com.br">Privacidade: privacidade@nexuscoretecnologia.com.br</a>
+        <a href="mailto:privacidade@nexuscoretecnologia.com.br">privacidade@nexuscoretecnologia.com.br</a>
         <a href="https://wa.me/5541998405354?text=Ol%C3%A1!%20Quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o%20do%20NexGrade." target="_blank" rel="noopener noreferrer">WhatsApp (41) 99840-5354</a>
+      </div>
+      <div class="footer-col">
+        <h5>Redes</h5>
+        <a href="https://www.instagram.com/nexgradeescolas" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.linkedin.com/company/nexus-core-tecnologia" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.youtube.com/@nexgradeescolas" target="_blank" rel="noopener noreferrer">YouTube</a>
       </div>
     </div>
     <p class="footer-aviso">O NexGrade é um sistema independente da Nexus Core Tecnologia, sem vínculo, parceria ou endosso da Secretaria de Estado da Educação do Paraná (SEED-PR). RCO e SEED-PR são sistemas e marcas do Governo do Estado do Paraná, citados apenas para indicar compatibilidade.</p>
     <div class="footer-bottom">
-      <span>© 2026 Nexus Core Tecnologia. Todos os direitos reservados.</span>
+      <span>© <span class="ano">2026</span> Nexus Core Tecnologia. Todos os direitos reservados.</span>
       <span>Piraquara/PR — Brasil</span>
     </div>
   </div>
 </footer>
 
 <script src="js/whatsapp.js" defer></script>
-<script src="js/nav.js"></script>
+<script src="js/nav.js?v=2"></script>
 <script src="js/chat.js" defer></script>
 <script src="js/video-partes.js" defer></script>
 
