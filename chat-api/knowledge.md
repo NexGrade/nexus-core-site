@@ -163,7 +163,7 @@ a coordenação compara na simulação e decide
 Como funciona
 Da escola cadastrada à grade pronta em quatro passos
 Os dados de sempre
-Professores, turmas, disciplinas, carga horária e disponibilidade, os mesmos dados que a escola já usa. O catálogo de matrizes já vem carregado.
+Professores, turmas, disciplinas, carga horária e disponibilidade, os mesmos dados que a escola já usa. As matrizes curriculares vêm do catálogo ou são cadastradas na implantação, conforme a rede.
 O motor testa milhares de combinações
 Um motor de otimização próprio busca a distribuição com o menor número de janelas possível, respeitando cada regra da escola.
 Revisão antes de aplicar
@@ -245,8 +245,8 @@ Planejamentos e avaliações aparecem no mês. Um toque no dia abre, cria ou edi
 Telas reais do sistema. Nomes de escolas e de professores foram removidos ou substituídos por exemplos.
 Gestão escolar
 Pensado para a rotina das escolas públicas
-Catálogo de cursos pronto para usar
-Mais de 400 matrizes de referência para 2027: Ensino Regular, integral, cívico-militar, campo, EJA e técnicos, com as disciplinas e as cargas de cada série. A escola usa as que oferta, ajusta ou monta a própria.
+Catálogo de cursos e matrizes
+Para a rede estadual do Paraná, mais de 400 matrizes de referência para 2027, com as disciplinas e as cargas de cada série. Para outros estados e redes, as matrizes são cadastradas na implantação, com os arquivos da secretaria de educação ou as informações da escola.
 Hora-atividade conforme a sua rede
 A proporção entre aulas e hora-atividade é configurável, porque cada rede tem a sua regra e ela pode mudar.
 Calendário letivo da rede
@@ -306,7 +306,7 @@ Grade, controle de ponto e carga horária em PDF, Excel ou CSV.
 Perguntas frequentes
 Dúvidas comuns das coordenações
 O NexGrade já vem com matrizes curriculares?
-Sim. O catálogo traz mais de 400 matrizes de referência para 2027 (Ensino Regular, integral, cívico-militar, campo, EJA e técnicos), com as disciplinas e as cargas de cada série. A escola marca as que oferta, ajusta o que for diferente na sua rede ou monta a própria matriz.
+Para a rede estadual do Paraná, sim: o catálogo traz mais de 400 matrizes de referência para 2027 (Ensino Regular, integral, cívico-militar, campo, EJA e técnicos), com as disciplinas e as cargas de cada série. Para outros estados e redes, as matrizes e as disciplinas são cadastradas na implantação, com base nos arquivos da secretaria de educação ou nas informações da própria escola. Em todos os casos, a escola usa só as que oferta e ajusta o que for diferente.
 Como a hora-atividade é calculada?
 Pela regra da rede ou da própria escola. A proporção entre aulas e hora-atividade é configurável no sistema, e não fixa no código, porque cada rede tem a sua regra e ela pode mudar.
 A grade nova substitui a atual automaticamente?
@@ -328,7 +328,7 @@ Não. O NexGrade trabalha só com dados de professores e da equipe da escola, co
 Os dados de uma escola ficam visíveis para outra?
 Não. Cada escola tem sua própria base. Professores, turmas e disponibilidade nunca se misturam com os de outra instituição.
 Quanto tempo leva para começar?
-Com os dados que a escola já tem hoje, a grade, a agenda do professor, as reservas, o assistente de IA e o arquivo da grade ficam prontos em dias, com a coordenação revisando cada passo.
+Com os dados que a escola já tem hoje, a grade, a agenda do professor, as reservas, o assistente de IA e o arquivo da grade ficam prontos em dias, com a coordenação revisando cada passo. Quando as matrizes da rede ainda não estão no catálogo, o prazo inclui o cadastro delas.
 Vamos organizar a grade de horários da sua escola?
 Traga os dados que já existem hoje. A gente prepara tudo com você revisando cada passo.
 Pedir demonstração pelo WhatsApp
